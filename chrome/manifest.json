@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "ExtendedLang – Live Subtitles",
+  "version": "1.0",
+  "description": "Live subtitles for any tab's audio, in the language you choose. Runs on a local Whisper server.",
+  "permissions": ["tabCapture", "offscreen", "storage", "activeTab", "scripting", "tabs"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_title": "ExtendedLang" },
+  "commands": {
+    "_execute_action": { "suggested_key": { "default": "Alt+Shift+C" } }
+  }
+}

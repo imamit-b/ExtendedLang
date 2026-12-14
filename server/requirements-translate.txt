@@ -1,0 +1,4 @@
+# Translation (NLLB-200) and language-specialist models. Skip with MINIMAL=1 ./run.sh
+transformers>=4.40
+torch
+sentencepiece

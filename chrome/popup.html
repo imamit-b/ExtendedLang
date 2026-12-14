@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { font: 13px system-ui, sans-serif; width: 260px; margin: 0; padding: 14px; color: #1d1d1f; }
+  h1 { font-size: 15px; margin: 0 0 12px; }
+  label { display: block; font-weight: 600; margin: 10px 0 4px; }
+  select { width: 100%; padding: 5px; font: inherit; }
+  button { width: 100%; margin-top: 14px; padding: 9px; font: inherit; font-weight: 600; border: 0;
+           border-radius: 8px; background: #0a66d8; color: #fff; cursor: pointer; }
+  button.stop { background: #c62828; }
+  #status { margin-top: 10px; font-size: 12px; color: #555; min-height: 16px; }
+</style>
+</head>
+<body>
+  <h1>ExtendedLang</h1>
+  <label for="target">Caption language</label>
+  <select id="target"></select>
+  <label for="source">Spoken language</label>
+  <select id="source"></select>
+  <label for="size">Text size</label>
+  <select id="size">
+    <option value="20">Small</option><option value="28">Medium</option>
+    <option value="36">Large</option><option value="48">Huge</option>
+  </select>
+  <button id="toggle">Start captions on this tab</button>
+  <div id="status"></div>
+  <script src="languages.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

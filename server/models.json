@@ -1,0 +1,7 @@
+{
+  "_comment": "Language-specialist Whisper models (Hugging Face ids). When this language is spoken, it is transcribed with the specialist, then translated with NLLB. Add a line to support a new language better. See README > Adding languages.",
+  "ta": "vasista22/whisper-tamil-medium",
+  "te": "vasista22/whisper-telugu-medium",
+  "kn": "vasista22/whisper-kannada-medium",
+  "ml": "kavyamanohar/AI4B-Indicwhisper-ml"
+}

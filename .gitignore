@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+server/models/
+mac/.build/
+mac/build/
+.DS_Store
+*.log
